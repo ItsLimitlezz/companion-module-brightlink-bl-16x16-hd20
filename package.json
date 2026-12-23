@@ -1,0 +1,32 @@
+{
+	"name": "brightlink-bl-16x16-hd20",
+	"version": "1.0.0",
+	"description": "Bitfocus Companion module for the Brightlink BL-16X16-HD20 HDMI matrix switcher",
+	"main": "src/main.js",
+	"type": "module",
+	"scripts": {
+		"test": "node --test",
+		"package": "companion-module-build",
+		"check": "companion-module-check",
+		"simulator": "node simulator/cli.js",
+		"format": "prettier -w ."
+	},
+	"license": "MIT",
+	"author": "CineTech Digital <info@cinetech.digital>",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ItsLimitlezz/companion-module-brightlink-bl-16x16-hd20.git"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.12.1"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^2.9.1",
+		"prettier": "^3.7.4"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.12.0"
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"id": "brightlink-bl-16x16-hd20",
+	"name": "brightlink-bl-16x16-hd20",
+	"shortname": "brightlink",
+	"description": "Route inputs to outputs on the Brightlink BL-16X16-HD20 HDMI matrix switcher, with live button feedback",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/ItsLimitlezz/companion-module-brightlink-bl-16x16-hd20.git",
+	"bugs": "https://github.com/ItsLimitlezz/companion-module-brightlink-bl-16x16-hd20/issues",
+	"maintainers": [
+		{
+			"name": "CineTech Digital",
+			"email": "info@cinetech.digital"
+		}
+	],
+	"legacyIds": [],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"manufacturer": "Brightlink",
+	"products": ["BL-16X16-HD20", "BL-8X8-HD20"],
+	"keywords": ["HDMI", "Matrix", "Router", "Switcher"]
+}
